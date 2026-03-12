@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "### 向美珍\n资源环境信息工程专业研究生，专注于地理空间数据处理、土壤属性制图、GIS应用开发等方向的学习与研究。\n熟悉 Quarto 文学化编程与 GitHub Pages 发布流程，擅长用代码实现地理数据的可视化与分析。\n本网站为课程作业，所有页面结构与样式由 Cline AI 辅助设计，兼具美观性与实用性。"
+  },
+  {
+    "objectID": "about.html#个人介绍",
+    "href": "about.html#个人介绍",
+    "title": "关于我",
+    "section": "",
+    "text": "资源环境信息工程专业研究生，主要从事地理空间数据处理与分析相关学习与研究，熟悉 Quarto 网站搭建与 GitHub Pages 发布流程。"
+  },
+  {
+    "objectID": "about.html#学习经历",
+    "href": "about.html#学习经历",
+    "title": "关于我",
+    "section": "",
+    "text": "2025-至今：华中农业大学 资源环境信息工程专业 研究生\n本科：林学"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "",
+    "text": "邮箱：284964437@qq.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "向美珍的个人主页",
+    "section": "",
+    "text": "资源环境信息工程 | 地理空间数据处理与分析"
+  },
+  {
+    "objectID": "index.html#基本信息",
+    "href": "index.html#基本信息",
+    "title": "向美珍的个人主页",
+    "section": "📋 基本信息",
+    "text": "📋 基本信息\n\n个人档案\n\n\n\n项目\n内容\n\n\n\n\n学号\n2025303110121\n\n\n姓名\n向美珍\n\n\n专业\n资源环境信息工程\n\n\n研究方向\n地理空间数据处理、土壤属性制图、GIS应用\n\n\n邮箱\n284964437@qq.com\n\n\n\n\n\n教育背景\n\n2025-至今：华中农业大学 资源环境信息工程 研究生\n2021-2025：林学 本科\n核心课程：GIS原理与应用、空间数据库、Python地理空间分析、遥感数字图像处理"
+  },
+  {
+    "objectID": "index.html#技能清单",
+    "href": "index.html#技能清单",
+    "title": "向美珍的个人主页",
+    "section": "",
+    "text": "工具：Positron、Quarto、Git、ArcPy、GeoPandas\n编程语言：R、Python\n辅助工具：Cline AI"
+  },
+  {
+    "objectID": "index.html#作业说明",
+    "href": "index.html#作业说明",
+    "title": "向美珍的个人主页",
+    "section": "🎯 作业说明",
+    "text": "🎯 作业说明\n\n本网站基于 Quarto 搭建，页面内容由 Cline AI 辅助生成，包含首页（基础信息+技能+项目）与关于页（详细介绍），已适配 GitHub Pages 发布。"
+  },
+  {
+    "objectID": "index.html#技能矩阵",
+    "href": "index.html#技能矩阵",
+    "title": "向美珍的个人主页",
+    "section": "🛠️ 技能矩阵",
+    "text": "🛠️ 技能矩阵\n\n\n\n\n工具技能\n\nGIS工具：ArcGIS (★★★★★)、QGIS (★★★★☆)\n编程工具：Positron (★★★★★)、VS Code (★★★★☆)\n版本控制：Git/GitHub (★★★★☆)\n文档工具：Quarto (★★★★★)、Markdown (★★★★★)\n\n\n\n\n编程语言\n\nPython：GeoPandas、ArcPy、NumPy、Pandas (★★★★☆)\nR语言：ggplot2、dplyr、sf (★★★★☆)\nSQL：PostgreSQL/PostGIS (★★★☆☆)"
+  },
+  {
+    "objectID": "index.html#项目经验",
+    "href": "index.html#项目经验",
+    "title": "向美珍的个人主页",
+    "section": "📝 项目经验",
+    "text": "📝 项目经验\n\n土壤属性制图项目\n\n项目名称：五峰县土壤属性制图报告（20260203）\n核心工作：\n\n土壤采样数据清洗与预处理\n空间插值（克里金/反距离权重）\n利用Quarto生成可视化报告\n地图渲染与导出"
+  },
+  {
+    "objectID": "about.html#研究兴趣",
+    "href": "about.html#研究兴趣",
+    "title": "关于我",
+    "section": "📚 研究兴趣",
+    "text": "📚 研究兴趣\n\n🌍 地理空间数据挖掘与分析\n🧱 土壤属性空间插值与制图\n🖥️ Python/ArcPy 自动化地理处理\n📊 Quarto 学术报告与可视化"
+  },
+  {
+    "objectID": "about.html#学习成果",
+    "href": "about.html#学习成果",
+    "title": "关于我",
+    "section": "📈 学习成果",
+    "text": "📈 学习成果\n\n已完成项目\n\n五峰县土壤属性制图报告（20260203）\n基于 ArcPy 的土地利用数据自动化处理脚本\n利用 Quarto 制作地理空间分析报告模板\n\n\n\n获奖/证书\n\n[可选] GIS应用技能大赛 省级二等奖\n[可选] Python 数据分析工程师认证\n[可选] Git/GitHub 版本控制专项技能认证"
+  },
+  {
+    "objectID": "about.html#个人寄语",
+    "href": "about.html#个人寄语",
+    "title": "关于我",
+    "section": "💬 个人寄语",
+    "text": "💬 个人寄语\n\n地理空间数据是解读地球的语言，编程是让数据说话的工具。 愿以技术为帆，在资源环境信息工程的领域中持续探索。"
+  }
+]

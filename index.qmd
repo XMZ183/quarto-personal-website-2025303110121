@@ -1,0 +1,63 @@
+---
+title: "向美珍的个人主页"
+format: html
+# 全局样式：圆角+阴影+字体优化
+html:
+  theme: cosmo # 精美主题（可选：cerulean/flatly/journal/litera/lumen/paper/readable/sandstone/simplex/spacelab/united/yeti）
+  css: styles.css
+  toc: true # 侧边目录
+  toc_float: true # 悬浮目录
+---
+
+<!-- 顶部横幅 -->
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px; border-radius: 10px; margin-bottom: 30px; text-align: center;">
+  <h1 style="margin: 0; font-size: 36px;">向美珍</h1>
+  <p style="margin: 10px 0 0; font-size: 18px;">资源环境信息工程 | 地理空间数据处理与分析</p>
+</div>
+
+## 📋 基本信息 {.panel-tabset}
+### 个人档案
+| 项目 | 内容 |
+|------|------|
+| 学号 | 2025303110121 |
+| 姓名 | 向美珍 |
+| 专业 | 资源环境信息工程 |
+| 研究方向 | 地理空间数据处理、土壤属性制图、GIS应用 |
+| 邮箱 | 284964437@qq.com |
+
+
+### 教育背景
+- **2025-至今**：华中农业大学 资源环境信息工程 研究生
+- **2021-2025**：林学 本科
+- **核心课程**：GIS原理与应用、空间数据库、Python地理空间分析、遥感数字图像处理
+
+## 🛠️ 技能矩阵
+<!-- 分栏布局 -->
+::: {.columns}
+::: {.column width="50%"}
+### 工具技能
+- **GIS工具**：ArcGIS (★★★★★)、QGIS (★★★★☆)
+- **编程工具**：Positron (★★★★★)、VS Code (★★★★☆)
+- **版本控制**：Git/GitHub (★★★★☆)
+- **文档工具**：Quarto (★★★★★)、Markdown (★★★★★)
+:::
+
+::: {.column width="50%"}
+### 编程语言
+- **Python**：GeoPandas、ArcPy、NumPy、Pandas (★★★★☆)
+- **R语言**：ggplot2、dplyr、sf (★★★★☆)
+- **SQL**：PostgreSQL/PostGIS (★★★☆☆)
+:::
+:::
+
+## 📝 项目经验
+### 土壤属性制图项目
+- 项目名称：五峰县土壤属性制图报告（20260203）
+- 核心工作：
+  1. 土壤采样数据清洗与预处理
+  2. 空间插值（克里金/反距离权重）
+  3. 利用Quarto生成可视化报告
+  4. 地图渲染与导出
+
+## 🎯 作业说明
+> 本网站基于 Quarto 搭建，页面内容由 Cline AI 辅助生成，包含首页（基础信息+技能+项目）与关于页（详细介绍），已适配 GitHub Pages 发布。

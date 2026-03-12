@@ -1,0 +1,39 @@
+---
+title: 关于我
+format: html
+html:
+  theme: cosmo
+  css: styles.css
+---
+
+<!-- 头像+简介卡片 -->
+<div style="display: flex; align-items: center; gap: 20px; background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 30px;">
+  <img src="./头像.jpg" alt="头像" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #667eea;">
+  <div>
+    ### 向美珍
+    资源环境信息工程专业研究生，专注于地理空间数据处理、土壤属性制图、GIS应用开发等方向的学习与研究。
+    熟悉 Quarto 文学化编程与 GitHub Pages 发布流程，擅长用代码实现地理数据的可视化与分析。
+    本网站为课程作业，所有页面结构与样式由 Cline AI 辅助设计，兼具美观性与实用性。
+  </div>
+</div>
+
+## 📚 研究兴趣
+- 🌍 地理空间数据挖掘与分析
+- 🧱 土壤属性空间插值与制图
+- 🖥️ Python/ArcPy 自动化地理处理
+- 📊 Quarto 学术报告与可视化
+
+## 📈 学习成果
+### 已完成项目
+1. 五峰县土壤属性制图报告（20260203）
+2. 基于 ArcPy 的土地利用数据自动化处理脚本
+3. 利用 Quarto 制作地理空间分析报告模板
+
+### 获奖/证书
+- [可选] GIS应用技能大赛 省级二等奖
+- [可选] Python 数据分析工程师认证
+- [可选] Git/GitHub 版本控制专项技能认证
+
+## 💬 个人寄语
+> 地理空间数据是解读地球的语言，编程是让数据说话的工具。
+> 愿以技术为帆，在资源环境信息工程的领域中持续探索。
